@@ -12,6 +12,7 @@
 7. Do a "hello world" test. Post your achievement on Discord so that we can celebrate with you!
 8. Read the documentation again.
 9. Use the software to do something interesting.
+10. Read the source code
 
 ### Start your own guide
 
