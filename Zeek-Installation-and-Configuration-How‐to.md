@@ -27,6 +27,11 @@ If you're unsure of what distro you're running:
 
 Get the latest, not the LTS, unless you have some special reason to hang back.
 
+PostFix
+
+Using Local Only to keep things simple.
+
+
 ### Explore the configuration files.
 
 ### Configure the software.
