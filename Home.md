@@ -4,3 +4,25 @@ This is a community project sponsored by Nearshore Cyber. Here you will find res
 
 Please direct questions and comments to the Nearshore Cyber Discord at https://discord.gg/SKgrFuu7KY
 
+## Theory, Frameworks, and Methodologies
+* The TaHiTI Method: https://www.betaalvereniging.nl/en//en/safety/tahiti/
+* Microsoft´s summary: https://www.microsoft.com/en-us/security/business/security-101/what-is-cyber-threat-hunting
+
+## Tools
+* Zeek: https://zeek.org
+* Suricata Network IDS: https://suricata.io/
+
+# Class Materials
+
+## Class 1
+
+# Introduction to threat hunting
+# Getting Zeek up and running
+
+## Class 2
+
+# Intro to network traffic analysis
+# Getting Suricata up and running
+
+
+
