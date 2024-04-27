@@ -2,6 +2,7 @@
 
 ## How to implement almost any piece of Linux/Unix-based software product
 
+0. Start your own guide
 1. Read the docs.
 2. Download and install the binaries.
 3. Explore the configuration files.
@@ -11,6 +12,12 @@
 7. Do a "hello world" test. Post your achievement on Discord so that we can celebrate with you!
 8. Read the documentation again.
 9. Use the software to do something interesting.
+
+### Start your own guide
+
+Write your own how-to with instructions on how to get, install, configure, and use Zeek. Interrogate the text, online resources, the logs, and your own thinking. Write down every question that comes to you, no matter how strange. The questions are at least as important as the questions. 
+
+Learn to become your own teacher. Write documentation as if you were going to hand it to someone else to use. If it helps, do that. Give access to an inquisitive friend. Make it social; make it fun. 
 
 ### Read the docs.
 
