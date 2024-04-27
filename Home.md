@@ -6,13 +6,13 @@ Please direct questions and comments to the Nearshore Cyber Discord at https://d
 
 ## Theory, Frameworks, and Methodologies
 
-* The TaHiTI Method: https://www.betaalvereniging.nl/en//en/safety/tahiti/
-* Microsoft´s summary: https://www.microsoft.com/en-us/security/business/security-101/what-is-cyber-threat-hunting
+The TaHiTI Method: https://www.betaalvereniging.nl/en//en/safety/tahiti/
+Microsoft´s summary: https://www.microsoft.com/en-us/security/business/security-101/what-is-cyber-threat-hunting
 
 ## Tools
 
-* Zeek: https://zeek.org
-* Suricata Network IDS: https://suricata.io/
+Zeek: https://zeek.org
+Suricata Network IDS: https://suricata.io/
 
 # Class Materials
 
