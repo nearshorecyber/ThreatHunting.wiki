@@ -6,3 +6,4 @@
 * Develop automations
 * Do detection engineering
 * Do AI stuff
+* Learn how to learn better
