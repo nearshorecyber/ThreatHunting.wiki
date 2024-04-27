@@ -1,4 +1,4 @@
-# Zeek
+# Zeek Installation and Configuration How-to
 
 ## How to implement almost any piece of Linux/Unix-based software product
 
@@ -27,6 +27,13 @@ If you're unsure of what distro you're running:
 
 Get the latest, not the LTS, unless you have some special reason to hang back.
 
+### Explore the configuration files.
+
+### Configure the software.
+
 ### Find out if the software is running.
 
-
+### Read the application's logs. 
+### Do a "hello world" test. Post your achievement on Discord so that we can celebrate with you!
+### Read the documentation again.
+### Use the software to do something interesting.
