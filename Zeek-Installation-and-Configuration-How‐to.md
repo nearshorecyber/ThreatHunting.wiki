@@ -49,3 +49,9 @@ Using Local Only to keep things simple.
 ### Do a "hello world" test. Post your achievement on Discord so that we can celebrate with you!
 ### Read the documentation again.
 ### Use the software to do something interesting.
+
+### Read the source code
+
+You don't have to be a programmer to read code. One of the joys of OSS is reading the code. If you haven't done it before, give it a try. If nothing else it will help you appreciate the marvel that is computer software. 
+
+You can find the source code for Zeek here: https://github.com/zeek/zeek/tree/master/src
