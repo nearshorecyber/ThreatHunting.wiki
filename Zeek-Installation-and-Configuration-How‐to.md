@@ -15,7 +15,7 @@
 
 ### Start your own guide
 
-Write your own how-to with instructions on how to get, install, configure, and use Zeek. Interrogate the text, online resources, the logs, and your own thinking. Write down every question that comes to you, no matter how strange. The questions are at least as important as the questions. 
+Write your own how-to with instructions on how to get, install, configure, and use Zeek. Interrogate the text, online resources, the logs, and your own thinking. Write down every question that comes to you, no matter how strange. The questions are at least as important as the questions. Creating a habit of documenting is almost essential of you are prone to distraction. If you find yourself getting distracted, interrogate your subject. Critique the text ARGUE with it. You have every right to do so. That is what OSS is about. Feeling the urge to switch to something else is a sign that you aren't engaging your chosen project with enough intensity. 
 
 Learn to become your own teacher. Write documentation as if you were going to hand it to someone else to use. If it helps, do that. Give access to an inquisitive friend. Make it social; make it fun. 
 
