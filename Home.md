@@ -13,6 +13,11 @@ Please direct questions and comments to the Nearshore Cyber Discord at https://d
 
 * Zeek: https://zeek.org
 * Suricata Network IDS: https://suricata.io/
+* Brim: https://www.brimdata.io/download/
+
+## Videos we especially like
+
+* https://youtu.be/nsFDquaanZ8?si=Dj0ba4TX7VmFtgQx
 
 # Class Materials
 
