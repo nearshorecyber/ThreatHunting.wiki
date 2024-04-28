@@ -1,4 +1,4 @@
-# Welcome to the ThreatHunting wiki!
+# Welcome to the Threat Hunting wiki!
 
 This is a community project sponsored by Nearshore Cyber. Here you will find resources about our free threat hunting course. The materials posted to this GitHub are offered without charge or restriction. 
 
