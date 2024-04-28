@@ -6,7 +6,7 @@ Please direct questions and comments to the Nearshore Cyber Discord at https://d
 
 ## Theory, Frameworks, and Methodologies
 
-* The TaHiTI Method: https://www.betaalvereniging.nl/en//en/safety/tahiti/
+* The TaHiTI Methodology: https://www.betaalvereniging.nl/wp-content/uploads/TaHiTI-Threat-Hunting-Methodology-whitepaper.pdf
 * Microsoft´s summary: https://www.microsoft.com/en-us/security/business/security-101/what-is-cyber-threat-hunting
 
 ## Tools
