@@ -27,19 +27,19 @@ Please direct questions and comments to the Nearshore Cyber Discord at https://d
 
 * TaHiTI
 
-** What has changed since 2018?
+* What has changed since 2018?
 
-*** Research: Verizon DBIR then and now
+* Research: Verizon DBIR then and now
 
-*** Crowdstrike's 1-10-60 challenge
+* Crowdstrike's 1-10-60 challenge
 
-*** Cyber insurance and risk
+* Cyber insurance and risk
 
-*** Threats
+* Threats
 
-*** Defense: Defenders' TTPs, tech, attitudes, limitations, and capabilities
+* Defense: Defenders' TTPs, tech, attitudes, limitations, and capabilities
 
-** What about adoption of TaHiTI? Why isn't everyone using it?
+* What about adoption of TaHiTI? Why isn't everyone using it?
 
 * Getting Zeek up and running
 
