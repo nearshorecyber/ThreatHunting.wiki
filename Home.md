@@ -21,7 +21,9 @@ Please direct questions and comments to the Nearshore Cyber Discord at https://d
 
 # Class Materials
 
-## Class 1
+## Class 1 - Friday, May 17 at 12 noon Oaxaca/CDMX/Denver time 
+
+Register here: https://www.linkedin.com/events/startingtohunt-apracticalintrod7191933366282158080/theater/
 
 * Introduction to threat hunting
 * TaHiTI
@@ -36,6 +38,7 @@ Please direct questions and comments to the Nearshore Cyber Discord at https://d
 * Getting Zeek up and running
 
 ## Class 2
+Date and time TBD
 
 * Intro to network traffic analysis
 * Getting Suricata up and running
