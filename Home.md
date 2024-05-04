@@ -47,26 +47,49 @@ Register here: https://www.linkedin.com/events/startingtohunt-apracticalintrod71
 Date and time TBD
 
 * The Threat Hunting Maturity Model and the Pyramid of Pain
-* Searching for Hashes
+* HMM0 Searching for IP addresses
 * Getting Suricata up and running
+* TaHiTI Initiate Phase
+* Writing an investigation abstract
 
 ## Module 3
 
+* HMM0 Searching for hashes
+
 ## Module 4
+
+* Searching for domain names
 
 ## Module 5
 
+* Searching for network artifacts
+
 ## Module 6
+
+* Searching for host artifacts
 
 ## Module 7
 
+* Searching for tools
+
 ## Module 8
+
+* Searching for TTPs
 
 ## Module 9
 
+* Searching for TTPs
+* MISP
+
 ## Module 10
+
+* Searching for TTPs
 
 ## Module 11
 
+* Searching for TTPs
+
 ## Module 12
 
+* Searching for TTPs
+* Contributing to the community
