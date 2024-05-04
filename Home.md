@@ -2,9 +2,15 @@
 
 This is a community project sponsored by Nearshore Cyber. Here you will find resources about our free threat hunting course. The materials posted to this GitHub are offered without charge or restriction. 
 
+Unlike most cybersecurity courses, the development and delivery of this one follow the open-source model. It draws inspiration and style from the free software movement led by people like Richard Stallman and Linus Torvalds. For more, read the GNU Manifesto: https://www.gnu.org/gnu/manifesto.en.html
+
+If you want to go down the rabbit hole and see how far it goes, https://hackermanifesto.org/en/english/
+
 Please direct questions and comments to the Nearshore Cyber Discord at https://discord.gg/SKgrFuu7KY
 
 ## Theory, Frameworks, and Methodologies
+
+The course is structured according to the TaHiTI Methodology and the Threat Hunting Maturity Model, often associated with the Pyramid of Pain. We will use the pyramid to study and practice threat hunting, starting with its rudiments at the bottom of the diagram (HMM0) and progressing upward to TTPs (HMM3). It is impossible to cover the entire progression from hashes to TTPs in twelve weeks. However, we will discuss the theory and provide practical exercises to start your own journey. If you have experience with threat hunting, the course may help consolidate what you know and fill gaps. If you are completely new to the subject, this may serve as an introduction and survey. 
 
 * The TaHiTI Methodology: https://www.betaalvereniging.nl/wp-content/uploads/DEF-TaHiTI-Threat-Hunting-Methodology.pdf
 * Microsoft´s summary: https://www.microsoft.com/en-us/security/business/security-101/what-is-cyber-threat-hunting
@@ -21,7 +27,7 @@ Please direct questions and comments to the Nearshore Cyber Discord at https://d
 
 # Class Materials
 
-## Class 1 - Friday, May 17 at 12 noon Oaxaca/CDMX/Denver time 
+## Module 1 - Friday, May 17 at noon Oaxaca/CDMX/Denver time 
 
 Register here: https://www.linkedin.com/events/startingtohunt-apracticalintrod7191933366282158080/theater/
 
@@ -34,14 +40,33 @@ Register here: https://www.linkedin.com/events/startingtohunt-apracticalintrod71
 * MITRE ATT&CK
 * COVID-19
 * Defense: Defenders' TTPs, tech, attitudes, limitations, and capabilities
-* What about adoption of TaHiTI? Why isn't everyone using it?
+* What about the adoption of TaHiTI? Why isn't everyone using it?
 * Getting Zeek up and running
 
-## Class 2
+## Module 2
 Date and time TBD
 
-* Intro to network traffic analysis
+* The Threat Hunting Maturity Model and the Pyramid of Pain
+* Searching for Hashes
 * Getting Suricata up and running
 
+## Module 3
 
+## Module 4
+
+## Module 5
+
+## Module 6
+
+## Module 7
+
+## Module 8
+
+## Module 9
+
+## Module 10
+
+## Module 11
+
+## Module 12
 
