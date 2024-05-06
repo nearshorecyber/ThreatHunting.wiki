@@ -19,7 +19,7 @@ The course is structured according to the TaHiTI Methodology and the Threat Hunt
 
 * Zeek: https://zeek.org
 * Suricata Network IDS: https://suricata.io/
-* Brim: https://www.brimdata.io/download/
+* Microsoft Copilot and Claude3
 
 ## Videos we especially like
 
@@ -47,6 +47,7 @@ Register here: https://www.linkedin.com/events/startingtohunt-apracticalintrod71
 Date and time TBD
 
 * The Threat Hunting Maturity Model and the Pyramid of Pain
+* The GenAI prompting habit
 * HMM0 Searching for IP addresses
 * Getting Suricata up and running
 * TaHiTI Initiate Phase
